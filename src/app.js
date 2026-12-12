@@ -1,15 +1,15 @@
-const searchForm = document.getElementById('search-form');
-const loadingIndicator = document.getElementById('loading-indicator');
+const weatherForm = document.getElementById('weather-form');
+const loading = document.getElementById('loading');
 const errorMessage = document.getElementById('error');
 const weatherSection = document.getElementById('weather');
 
 const cityName = document.getElementById('city-name');
 const temperature = document.getElementById('temperature');
 const humidity = document.getElementById('humidity');
-const wind = document.getElementById('wind');
+const windSpeed = document.getElementById('wind-speed');
 const forecast = document.getElementById('forecast');
 
-searchForm.addEventListener('submit', async function (event) {
+weatherForm.addEventListener('submit', async function (event) {
     event.preventDefault();
     await getWeatherData(document.getElementById('city-input').value.trim());
 });
@@ -52,7 +52,7 @@ async function getWeatherData(city) {
         cityName.textContent = `${location.name}, ${location.country}`;
         temperature.textContent = `Temperature: ${weatherData.current.temperature_2m}┬░C`;
         humidity.textContent = `Humidity: ${weatherData.current.relative_humidity_2m}%`;
-        wind.textContent = `Wind: ${weatherData.current.wind_speed_10m} km/h`;
+        windSpeed.textContent = `Wind: ${weatherData.current.wind_speed_10m} km/h`;
 
         forecast.innerHTML = '';
 
@@ -77,7 +77,7 @@ async function getWeatherData(city) {
                 weatherSection.hidden = true;
 
     } finally {
-        loadingIndicator.hidden = true;
+        loading.hidden = true;
 
     }
 }
