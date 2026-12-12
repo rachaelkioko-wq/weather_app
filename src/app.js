@@ -50,9 +50,9 @@ async function getWeatherData(city) {
         const weatherData = await weatherResponse.json();
 
         cityName.textContent = `${location.name}, ${location.country}`;
-        temperature.textContent = `Temperature: ${weatherData.current.temperature_2m}┬░C`;
-        humidity.textContent = `Humidity: ${weatherData.current.relative_humidity_2m}%`;
-        windSpeed.textContent = `Wind: ${weatherData.current.wind_speed_10m} km/h`;
+        temperature.textContent = `${weatherData.current.temperature_2m}°C`;
+        humidity.textContent = `${weatherData.current.relative_humidity_2m}%`;
+        windSpeed.textContent = `${weatherData.current.wind_speed_10m} km/h`;
 
         forecast.innerHTML = '';
 
