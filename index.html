@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather App</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script src="app.js" defer></script>
 </head>
 <body>
     
@@ -17,14 +17,14 @@
         <input type="text" 
         id="city-input"
          placeholder="Enter city name" required>
-        >
+        
         <button type="submit">Get Weather</button>
     </form>
 
-    <p id="loading "hidden>Loading Weather...</p>
+    <p id="loading"hidden>Loading Weather...</p>
     <p id="error" role="alert"></p>
 
-    <section id="weather" true hidden>
+    <section id="weather"hidden>
         <h2 id="city-name"></h2>
 
         <h3>Current Weather</h3>
