@@ -59,7 +59,7 @@ async function getWeatherData(city) {
         for (let i = 1; i <= 5; i++) {
             const day = document.createElement('div');
             day.className = 'forecast-day';
-            day.innerHTML = `
+            day.innerHTML = ` 
                 <h4>${weatherData.daily.time[i]}</h4>
                 <p>High: ${weatherData.daily.temperature_2m_max[i]}┬░C</p>
                 <p>Low: ${weatherData.daily.temperature_2m_min[i]}┬░C</p>
