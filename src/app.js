@@ -61,7 +61,7 @@ async function getWeatherData(city) {
             day.className = 'forecast-day';
 
             const date = new Date(weatherData.daily.time[i]+`T00:00`);
-            const dayName = date.toLocaleDateString(`en-US`, { weekday:'short' });
+            const dayName = date.toLocaleDateString(`en-US`, { weekday:'long', day: 'numeric', month: 'short' });
             
             day.innerHTML = ` 
                 <h4>${dayName}</h4>
