@@ -85,7 +85,9 @@ async function getWeatherData(city) {
     }
 }
 
-const city = "Nairobi";
+function testNairobiAPI() {    
+    
+    const city = "Nairobi";
 
 const cityUrl = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1`;
 
@@ -124,3 +126,4 @@ fetch(cityUrl)
     .catch(error => {
         console.log("Error fetching city data:", error);
     });
+}
