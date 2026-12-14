@@ -59,10 +59,9 @@ async function getWeatherData(city) {
         for (let i = 1; i <= 5; i++) {
             const day = document.createElement('div');
             day.className = 'forecast-day';
-            
             const date = new Date(weatherData.daily.time[i]+`T00:00)`);
             const dayName = date.toLocaleDateString(`en-US`, { weekday: 'short' });
-
+            
             day.innerHTML = ` 
                 <h4>${dayName}</h4>
                 <p>High: ${weatherData.daily.temperature_2m_max[i]}°C</p>
@@ -85,6 +84,8 @@ async function getWeatherData(city) {
 
     }
 }
+
+const city = "Nairobi";
 
 const cityUrl = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1`;
 
